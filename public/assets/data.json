@@ -14,7 +14,7 @@
       "projectName": "Tech Book Club",
       "tools": "HTML, CSS",
       "RepositoryURL": "https://github.com/mohammedAdelAv/tech-book-club",
-      "LiveSiteURL": "https://mohammedadelav.github.io/tech-book-club/"
+      "LiveSiteURL": "https://mohammed-adel-dev.github.io/tech-book-club/"
     },
     {
       "Image": "assets/images/thumbnail-project-3-large.webp",
@@ -22,7 +22,7 @@
       "projectName": "Todo App",
       "tools": "HTML, CSS, JS",
       "RepositoryURL": "https://github.com/mohammedAdelAv/To-Do",
-      "LiveSiteURL": "https://mohammedadelav.github.io/To-Do/"
+      "LiveSiteURL": "https://mohammed-adel-dev.github.io/To-Do/"
     },
     {
       "Image": "assets/images/Bento Grid.webp",
@@ -30,7 +30,7 @@
       "projectName": "Bento Grid",
       "tools": "HTML, CSS",
       "RepositoryURL": "https://github.com/mohammedAdelAv/Bento-grid-main",
-      "LiveSiteURL": "https://mohammedadelav.github.io/Bento-grid-main/"
+      "LiveSiteURL": "https://mohammed-adel-dev.github.io/Bento-grid-main/"
     },
     {
       "Image": "assets/images/Recipe Page.webp",
@@ -38,7 +38,8 @@
       "projectName": "Recipe Page",
       "tools": "HTML, CSS",
       "RepositoryURL": "https://github.com/mohammedAdelAv/recipe-page-main",
-      "LiveSiteURL": "https://mohammedadelav.github.io/recipe-page-main/"
+      "LiveSiteURL": "https://mohamed-adel-dev.github.io/recipe-page-main/"
+
     },
     {
       "Image": "assets/images/Social Links Profile.webp",
@@ -46,7 +47,7 @@
       "projectName": "Social Links Profile",
       "tools": "HTML, CSS",
       "RepositoryURL": "https://github.com/mohammedAdelAv/Social-links-profile",
-      "LiveSiteURL": "https://mohammedadelav.github.io/Social-links-profile/"
+      "LiveSiteURL": "https://mohammed-adel-dev.github.io/Social-links-profile/"
     }
   ],
   "messages": [

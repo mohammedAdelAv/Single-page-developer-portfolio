@@ -10,7 +10,7 @@ import { Message } from '../../core/models/message';
   selector: 'app-single-page',
   imports: [CommonModule, FormsModule, ReactiveFormsModule],
   templateUrl: './single-page.html',
-  styleUrl: './single-page.css',
+  styleUrls: ['./single-page.css'],
 })
 export class SinglePage implements OnInit {
 
@@ -21,12 +21,13 @@ export class SinglePage implements OnInit {
 
   constructor(private serv: DataService, private fb: FormBuilder
   ) {
-    this.showData();
+
   }
 
   ngOnInit(): void {
     // 3
     this.createForm();
+    this.showData();
   }
 
   // 4
@@ -51,9 +52,9 @@ export class SinglePage implements OnInit {
   }
 
   submit(messageForm: any) {
-    if (this.messageForm.invalid) return;
+    if (messageForm.invalid) return;
     this.serv.post(messageForm.value).subscribe((res: any) => {
-      this.messageForm.reset();
+      messageForm.reset();
     });
   }
 
