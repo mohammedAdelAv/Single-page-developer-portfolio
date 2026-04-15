@@ -5,7 +5,7 @@
       "id": "2sd3",
       "projectName": "Personal Finance App",
       "tools": "Angular, TS, Bootstrap, HTML, CSS",
-      "RepositoryURL": "https://github.com/mohammedAdelAv/Personal-Finance-App",
+      "RepositoryURL": "https://github.com/mohamed-adel-dev/Personal-Finance-App",
       "LiveSiteURL": ""
     },
     {
@@ -13,7 +13,7 @@
       "id": "rwe4",
       "projectName": "Tech Book Club",
       "tools": "HTML, CSS",
-      "RepositoryURL": "https://github.com/mohammedAdelAv/tech-book-club",
+      "RepositoryURL": "https://github.com/mohamed-adel-dev/tech-book-club",
       "LiveSiteURL": "https://mohammed-adel-dev.github.io/tech-book-club/"
     },
     {
@@ -21,7 +21,7 @@
       "id": "vrr3",
       "projectName": "Todo App",
       "tools": "HTML, CSS, JS",
-      "RepositoryURL": "https://github.com/mohammedAdelAv/To-Do",
+      "RepositoryURL": "https://github.com/mohamed-adel-dev/To-Do",
       "LiveSiteURL": "https://mohammed-adel-dev.github.io/To-Do/"
     },
     {
@@ -29,15 +29,15 @@
       "id": "4df5",
       "projectName": "Bento Grid",
       "tools": "HTML, CSS",
-      "RepositoryURL": "https://github.com/mohammedAdelAv/Bento-grid-main",
-      "LiveSiteURL": "https://mohammed-adel-dev.github.io/Bento-grid-main/"
+      "RepositoryURL": "https://github.com/mohamed-adel-dev/Bento-grid-main",
+      "LiveSiteURL": "https://mohamed-adel-dev.github.io/Bento-grid-main/"
     },
     {
       "Image": "assets/images/Recipe Page.webp",
       "id": "b8a3",
       "projectName": "Recipe Page",
       "tools": "HTML, CSS",
-      "RepositoryURL": "https://github.com/mohammedAdelAv/recipe-page-main",
+      "RepositoryURL": "https://github.com/mohamed-adel-dev/recipe-page-main",
       "LiveSiteURL": "https://mohamed-adel-dev.github.io/recipe-page-main/"
 
     },
@@ -46,8 +46,8 @@
       "id": "7768",
       "projectName": "Social Links Profile",
       "tools": "HTML, CSS",
-      "RepositoryURL": "https://github.com/mohammedAdelAv/Social-links-profile",
-      "LiveSiteURL": "https://mohammed-adel-dev.github.io/Social-links-profile/"
+      "RepositoryURL": "https://github.com/mohamed-adel-dev/Social-links-profile",
+      "LiveSiteURL": "https://mohamed-adel-dev.github.io/Social-links-profile/"
     }
   ],
   "messages": [
