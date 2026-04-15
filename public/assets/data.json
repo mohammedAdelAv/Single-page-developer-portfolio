@@ -6,7 +6,7 @@
       "projectName": "Personal Finance App",
       "tools": "Angular, TS, Bootstrap, HTML, CSS",
       "RepositoryURL": "https://github.com/mohamed-adel-dev/Personal-Finance-App",
-      "LiveSiteURL": ""
+      "LiveSiteURL": "https://personal-finance-app-bay-eight.vercel.app/auth/login"
     },
     {
       "Image": "assets/images/Tech Book Club.webp",
